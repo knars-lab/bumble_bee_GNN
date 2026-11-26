@@ -1,0 +1,19 @@
+[project]
+name = "bumble-bee-gnn"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Wouter Driessen", email = "wouter.driessen@wur.nl" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "ruff>=0.17.6",
+]
+
+[project.scripts]
+bumble-bee-gnn = "bumble_bee_gnn:main"
+
+[build-system]
+requires = ["uv_build>=0.12.21,<0.13.0"]
+build-backend = "uv_build"
