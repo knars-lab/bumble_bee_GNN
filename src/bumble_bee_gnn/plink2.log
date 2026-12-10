@@ -1,0 +1,15 @@
+PLINK v2.0.0-b.1.5-dev 64-bit (27 Nov 2026)
+Options in effect:
+  --export A--out /home/knars/code/research/bumble_bee_GNN/data/additive_encoding/test_vcf_1_/home/knars/code/research/bumble_bee_GNN/data/test_additive_encoding_output.raw
+  --set-missing-var-ids @:#
+  --vcf /home/knars/code/research/bumble_bee_GNN/data/test_data/test_vcf_1
+
+Hostname: knars-pc
+Working directory: /home/knars/code/research/bumble_bee_GNN/src/bumble_bee_gnn
+Start time: Mon Nov 30 11:47:41 2026
+
+Error: --export requires at least one output format.  (Did you forget 'ped' or
+'vcf'?)
+For more info, try "plink2 --help <flag name>" or "plink2 --help | more".
+
+End time: Mon Nov 30 11:47:41 2026
